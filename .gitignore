@@ -1,0 +1,21 @@
+﻿# Python / env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# KEY: raw/processed data and model checkpoints never go to Git (PRD/TRD rule).
+# Think: you don't mail the whole library with your notes.
+data/
+artifacts/
+*.pt
+*.pth
+*.ckpt
+
+# Outputs and scratch
+outputs/
+reports/tmp/
+*.log
+.vscode/
